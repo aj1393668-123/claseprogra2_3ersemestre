@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#17221f">
+    <title>
+    La Visera | Tienda de gorras
+    </title>
+    <link rel="stylesheet" href="tienda.css">
+    <script src="tienda.js" defer>
+    </script>
+  </head>
+  <body>
+    <header>
+      <a class="marca" href="#inicio">
+      <b>
+      ✦
+      </b>
+      LA VISERA
+      <span>
+      .
+      </span>
+      </a>
+      <a class="nav-carrito" href="#carrito">
+      Tu carrito
+      <strong id="contador">
+      0
+      </strong>
+      </a>
+    </header>
+    <main id="inicio">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">
+          ESTILO QUE VA CONTIGO
+          </p>
+          <h1>
+          Encuentra tu
+          <br>
+          <em>
+          siguiente gorra.
+          </em>
+          </h1>
+          <p>
+          De la cancha a la calle: encuentra esa pieza que completa tu look.
+          </p>
+          <a class="boton lima" href="#catalogo">
+          Explorar colección
+          <b>
+          ↘
+          </b>
+          </a>
+        </div>
+        <div class="hero-gorra" aria-hidden="true">
+          <i>
+          </i>
+          <b>
+          ✦
+          </b>
+          <small>
+          DROP
+          <br>
+          2026
+          </small>
+        </div>
+        <div class="hero-foot">
+          <span>
+          01 / 08
+          </span>
+          <span>
+          Selección curada · Hecha para destacar
+          </span>
+        </div>
+      </section>
+      <section id="catalogo" class="seccion">
+        <div class="encabezado">
+          <div>
+            <p class="eyebrow verde">
+            ESCOGE TU ESTILO
+            </p>
+            <h2>
+            La colección
+            <span>
+            .
+            </span>
+            </h2>
+          </div>
+          <p>
+          Piezas deportivas y urbanas para llevar a tu manera.
+          </p>
+        </div>
+        <div class="controles">
+          <label>
+          ⌕
+          <input id="busqueda" type="search" placeholder="Buscar una gorra..." aria-label="Buscar productos">
+          </label>
+          <select id="categoria" aria-label="Filtrar por categoría">
+          <option value="todas">
+          Todas las categorías
+          </option>
+          </select>
+          <small id="cantidad-resultados" aria-live="polite">
+          </small>
+        </div>
+        <div id="rejilla-productos" class="rejilla">
+        </div>
+        <p id="sin-resultados" class="vacio" hidden>
+        </p>
+      </section>
+      <section id="carrito" class="seccion compra">
+        <div>
+          <div class="encabezado">
+            <div>
+              <p class="eyebrow verde">
+              TU SELECCIÓN
+              </p>
+              <h2>
+              El carrito
+              <span>
+              .
+              </span>
+              </h2>
+            </div>
+            <small id="unidades">
+            0 artículos
+            </small>
+          </div>
+          <p id="mensaje-carrito" class="mensaje" role="status" aria-live="polite">
+          </p>
+          <div id="lineas-carrito">
+          </div>
+          <div class="cupon">
+            <label for="codigo-cupon">
+            ¿Tienes un código de descuento?
+            </label>
+            <div>
+              <input id="codigo-cupon" placeholder="Escribe tu cupón">
+              <button id="aplicar-cupon" class="boton borde">
+              Aplicar
+              </button>
+            </div>
+            <p id="mensaje-cupon" class="mensaje" role="status" aria-live="polite">
+            </p>
+          </div>
+          <div class="total">
+            <span>
+            Total
+            </span>
+            <b id="total">
+            $0
+            </b>
+          </div>
+          <small id="detalle-descuento" hidden>
+          </small>
+          <button id="finalizar" class="boton lima ancho">
+          Finalizar pedido
+          <b>
+          →
+          </b>
+          </button>
+          <p id="mensaje-pedido" class="mensaje" role="status" aria-live="polite">
+          </p>
+        </div>
+        <aside class="resumen">
+          <p class="eyebrow verde">
+          DESGLOSE
+          </p>
+          <h3>
+          Resumen por categoría
+          </h3>
+          <p class="ayuda">
+          Al confirmar, aquí verás las unidades y el subtotal de cada categoría del pedido.
+          </p>
+          <table>
+            <thead>
+              <tr>
+                <th>
+                Categoría
+                </th>
+                <th>
+                Unid.
+                </th>
+                <th>
+                Subtotal
+                </th>
+              </tr>
+            </thead>
+            <tbody id="resumen">
+              <tr>
+                <td colspan="3">
+                Aún no hay pedidos.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="pedido">
+            <small>
+            ÚLTIMO PEDIDO
+            </small>
+            <b id="ultimo-codigo">
+            —
+            </b>
+          </div>
+          <p class="nota">
+          ✳ Prueba:
+          <b>
+          VISERA10
+          </b>
+          ,
+          <b>
+          ESTILO15
+          </b>
+          o
+          <b>
+          GOL20
+          </b>
+          .
+          </p>
+        </aside>
+      </section>
+    </main>
+    <footer>
+      <a class="marca" href="#inicio">
+      <b>
+      ✦
+      </b>
+      LA VISERA
+      <span>
+      .
+      </span>
+      </a>
+      <p>
+      Encuentra tu estilo. Lleva tu historia.
+      </p>
+      <small>
+      © 2026 La Visera
+      </small>
+    </footer>
+  </body>
+</html>
